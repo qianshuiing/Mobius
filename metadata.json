@@ -1,0 +1,6 @@
+{
+  "name": "RikkaHub Unified Deploy",
+  "description": "整合 rikkahub/rikkahub 与 MiaoWuNYA/rikkahub-sillytavern-android 的移动端自动化部署脚本生成与工作台",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
